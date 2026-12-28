@@ -36,4 +36,4 @@ Embedded gateway for connecting smart devices across communication interfaces, e
 
 - **LinkedIn:** [linkedin.com/in/gorrepatiabhi](https://www.linkedin.com/in/gorrepatiabhi/)
 - **Location:** Austin, Texas — open to relocation
-- **GitHub:** [github.com/abhi89532](https://github.com/abhi89532)
+- **GitHub:** [github.com/abhishek-gorrepati](https://github.com/abhishek-gorrepati)
